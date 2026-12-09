@@ -1,0 +1,846 @@
+{
+  "families": [
+    {
+      "id": 105,
+      "name": "Plantíos",
+      "label": "Plantíos para huerto",
+      "slug": "plantios",
+      "desc": "Desde el plantel hasta la maceta injertada. La gama de Orto Mio cubre hortalizas, aromáticas y pimientos picantes en varios formatos de venta.",
+      "alt": "Hileras de plantíos en cultivo",
+      "url": "https://semillasiluro.com/categoria-producto/plantios/",
+      "icon": "assets/iconos/plantios.png",
+      "photo": "assets/foto/plantios.webp",
+      "isolated": false,
+      "count": 1014,
+      "branches": [
+        {
+          "id": 130,
+          "title": "PLANTA AROMATICA EN MACETA 14 CM",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-aromatica-en-maceta-14-cm/",
+          "count": 57
+        },
+        {
+          "id": 109,
+          "title": "PLANTA DE PIMIENTOS PICANTES EN MACETA 14 CM",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-de-pimientos-picantes-en-maceta-14-cm/",
+          "count": 37
+        },
+        {
+          "id": 128,
+          "title": "PLANTA EN MACETA 10 CM",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-en-maceta-10-cm/",
+          "count": 289
+        },
+        {
+          "id": 177,
+          "title": "PLANTA EN PACK (10 PACK POR BANDEJA)",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-en-pack-10-pack-por-bandeja/",
+          "count": 10
+        },
+        {
+          "id": 107,
+          "title": "PLANTA EN PACK (8 PACKS POR BANDEJA)",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-en-pack-8-packs-por-bandeja/",
+          "count": 554
+        },
+        {
+          "id": 129,
+          "title": "PLANTA INJERTADA EN MACETA 10 CM",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-injertada-en-maceta-10-cm/",
+          "count": 13
+        },
+        {
+          "id": 108,
+          "title": "PLANTA INJERTADA EN MACETA 14 CM",
+          "url": "https://semillasiluro.com/categoria-producto/plantios/planta-injertada-en-maceta-14-cm/",
+          "count": 54
+        }
+      ],
+      "featured": [
+        {
+          "id": 5138,
+          "name": "ACELGA VERDE PENCA BLANCA var. LUSIANA",
+          "sku": "H040",
+          "image": "assets/p/7303d7f449b91d92b1.webp"
+        },
+        {
+          "id": 5139,
+          "name": "ACELGA AMARILLA PENCA BLANCA",
+          "sku": "H041",
+          "image": "assets/p/9d2751c315762ae642.webp"
+        },
+        {
+          "id": 5140,
+          "name": "TOMATE CUERNO DE LOS ANDES",
+          "sku": "HIN42",
+          "image": "assets/p/40c0845043a7b9dc2e.webp"
+        },
+        {
+          "id": 5141,
+          "name": "PIMIENTO PICANTE PIRAMIDE (EX CORAZONCITO)",
+          "sku": "HPF5",
+          "image": "assets/p/7fb69faa376a274355.webp"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Semillas hortícolas",
+      "label": "Semillas hortícolas",
+      "slug": "semillas-horticolas",
+      "desc": "Variedades de huerta y aromáticas para construir el surtido de cada temporada, con líneas biológicas y semillas para brotes.",
+      "alt": "Selección de hortalizas frescas",
+      "url": "https://semillasiluro.com/categoria-producto/semillas-horticolas/",
+      "icon": "assets/iconos/semillas-horticolas.png",
+      "photo": "assets/foto/semillas-horticolas.webp",
+      "isolated": false,
+      "count": 129,
+      "branches": [
+        {
+          "id": 112,
+          "title": "Aromáticas",
+          "url": "https://semillasiluro.com/categoria-producto/semillas-horticolas/aromaticas/",
+          "count": 26
+        },
+        {
+          "id": 114,
+          "title": "Bio-brotes",
+          "url": "https://semillasiluro.com/categoria-producto/semillas-horticolas/bio-brotes/",
+          "count": 8
+        },
+        {
+          "id": 113,
+          "title": "Biológicas",
+          "url": "https://semillasiluro.com/categoria-producto/semillas-horticolas/biologicas/",
+          "count": 10
+        },
+        {
+          "id": 111,
+          "title": "Hortícolas",
+          "url": "https://semillasiluro.com/categoria-producto/semillas-horticolas/horticolas/",
+          "count": 85
+        }
+      ],
+      "featured": [
+        {
+          "id": 5144,
+          "name": "ACELGA VERDE PENCA ANCHA",
+          "sku": "",
+          "image": "assets/p/bb43a0f1a3dc76ef94.webp"
+        },
+        {
+          "id": 5146,
+          "name": "ACELGA AMARILLA",
+          "sku": "",
+          "image": "assets/p/af85f1595758e458c3.webp"
+        },
+        {
+          "id": 5148,
+          "name": "ACHICORIA DE VERANO",
+          "sku": "",
+          "image": "assets/p/3db8e6b30688573351.webp"
+        },
+        {
+          "id": 5150,
+          "name": "ALCACHOFAS SIN ESPINAS",
+          "sku": "",
+          "image": "assets/p/009588a0f56e10e3df.webp"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Bulbos",
+      "label": "Bulbos de flor",
+      "slug": "bulbos",
+      "desc": "Ajo, colecciones florales y cofres de temporada. Encuentra las campañas de otoño y primavera, incluidas las colecciones Black y Eco.",
+      "alt": "Tulipanes de varios colores en flor",
+      "url": "https://semillasiluro.com/categoria-producto/bulbos/",
+      "icon": "assets/iconos/bulbos.png",
+      "photo": "assets/foto/bulbos.webp",
+      "isolated": false,
+      "count": 467,
+      "branches": [
+        {
+          "id": 93,
+          "title": "Otoño",
+          "url": "https://semillasiluro.com/categoria-producto/bulbos/otono/",
+          "count": 243
+        },
+        {
+          "id": 94,
+          "title": "Primavera",
+          "url": "https://semillasiluro.com/categoria-producto/bulbos/primavera/",
+          "count": 224
+        }
+      ],
+      "featured": [
+        {
+          "id": 4156,
+          "name": "TULIPÁN BLUE AIMABLE",
+          "sku": "0099ILLB0",
+          "image": "assets/p/503d80fa6dc03dfb09.webp"
+        },
+        {
+          "id": 4158,
+          "name": "TULIPÁN BROADWAY",
+          "sku": "0103ILLB0",
+          "image": "assets/p/cb8a924850ec361290.webp"
+        },
+        {
+          "id": 4161,
+          "name": "TULIPÁN DON QUICHOTTE",
+          "sku": "0105ILLB0",
+          "image": "assets/p/63840a464c734fe365.webp"
+        },
+        {
+          "id": 4164,
+          "name": "TULIPÁN GOLDEN PARADE",
+          "sku": "0106ILLB0",
+          "image": "assets/p/4f45c385a3b8753c18.webp"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Cactus y Suculentas",
+      "label": "Cactus y suculentas",
+      "slug": "cactus-y-suculentas",
+      "desc": "Surtidos organizados por tamaño de maceta y colecciones para exposición. Encuentra cactus mini y referencias de formatos superiores.",
+      "alt": "Surtido de cactus de distintas formas",
+      "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/",
+      "icon": "assets/iconos/cactus-y-suculentas.png",
+      "photo": "assets/foto/cactus-y-suculentas.webp",
+      "isolated": false,
+      "count": 346,
+      "branches": [
+        {
+          "id": 84,
+          "title": "Maceta 10.5",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-10-5/",
+          "count": 92
+        },
+        {
+          "id": 85,
+          "title": "Maceta 10.5 Collection",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-10-5-collection/",
+          "count": 15
+        },
+        {
+          "id": 86,
+          "title": "Maceta 14",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-14/",
+          "count": 7
+        },
+        {
+          "id": 137,
+          "title": "Maceta 3.5",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-3-5/",
+          "count": 2
+        },
+        {
+          "id": 87,
+          "title": "Maceta 5.5",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-5-5/",
+          "count": 24
+        },
+        {
+          "id": 88,
+          "title": "Maceta 6.5",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-6-5/",
+          "count": 71
+        },
+        {
+          "id": 89,
+          "title": "Maceta 6.5 Collection",
+          "url": "https://semillasiluro.com/categoria-producto/cactus-y-suculentas/maceta-6-5-collection/",
+          "count": 122
+        }
+      ],
+      "featured": [
+        {
+          "id": 3623,
+          "name": "ADROMISCHUS ARUGULA",
+          "sku": "5500015",
+          "image": "assets/p/97c7aa91abf0f63975.webp"
+        },
+        {
+          "id": 3624,
+          "name": "ADROMISCHUS TRUNCATUS",
+          "sku": "5500046",
+          "image": "assets/p/569d3a7ab2558b4866.webp"
+        },
+        {
+          "id": 3625,
+          "name": "KIWI AEONIUM",
+          "sku": "5500017",
+          "image": "assets/p/e460ffc378d44ca2ef.webp"
+        },
+        {
+          "id": 3626,
+          "name": "COTYLEDON LADISMITHIENSIS",
+          "sku": "5500098",
+          "image": "assets/p/5490b380066e623d94.webp"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Árboles frutales",
+      "label": "Árboles frutales y cítricos",
+      "slug": "arboles-frutales",
+      "desc": "Frutales y cítricos en distintos formatos para jardín y huerto. En el catálogo encontrarás cítricos nacionales y sicilianos.",
+      "alt": "Naranjos con fruto en maceta",
+      "url": "https://semillasiluro.com/categoria-producto/arboles-frutales/",
+      "icon": "assets/iconos/arboles-frutales.png",
+      "photo": "assets/foto/arboles-frutales.webp",
+      "isolated": false,
+      "count": 209,
+      "branches": [
+        {
+          "id": 119,
+          "title": "Cítricos",
+          "url": "https://semillasiluro.com/categoria-producto/arboles-frutales/citricos/",
+          "count": 30
+        },
+        {
+          "id": 117,
+          "title": "Frutales",
+          "url": "https://semillasiluro.com/categoria-producto/arboles-frutales/frutales/",
+          "count": 162
+        }
+      ],
+      "featured": [
+        {
+          "id": 5582,
+          "name": "ALBARICOQUERO – BULIDA",
+          "sku": "53 3F3F100",
+          "image": "assets/p/07665a7a1a7adf18f4.webp"
+        },
+        {
+          "id": 5584,
+          "name": "ALBARICOQUERO – CURROT",
+          "sku": "53 3F3F110",
+          "image": "assets/p/823ab726b06bd933df.webp"
+        },
+        {
+          "id": 5586,
+          "name": "ALBARICOQUERO – TADEU",
+          "sku": "53 3F3F120",
+          "image": "assets/p/53b3d2865f76566ede.webp"
+        },
+        {
+          "id": 5588,
+          "name": "ALMENDRO – GLORIETA",
+          "sku": "53 3F3F130",
+          "image": "assets/p/c20e0611ac5f3fb289.webp"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Plantas",
+      "label": "Plantas ornamentales",
+      "slug": "plantas",
+      "desc": "Rosales, arbustos, kiwis, parras y colecciones como proteas y leucadendros para completar la oferta de exterior.",
+      "alt": "Protea Little Prince en flor",
+      "url": "https://semillasiluro.com/categoria-producto/plantas/",
+      "icon": "assets/iconos/plantas.png",
+      "photo": "assets/foto/plantas.webp",
+      "isolated": false,
+      "count": 94,
+      "branches": [
+        {
+          "id": 102,
+          "title": "Arbustos",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/arbustos/",
+          "count": 40
+        },
+        {
+          "id": 103,
+          "title": "Kiwis",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/kiwis/",
+          "count": 4
+        },
+        {
+          "id": 132,
+          "title": "Leucadendron",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/leucadendron/",
+          "count": 2
+        },
+        {
+          "id": 133,
+          "title": "Leucospermum",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/leucospermum/",
+          "count": 4
+        },
+        {
+          "id": 104,
+          "title": "Parras",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/parras/",
+          "count": 1
+        },
+        {
+          "id": 131,
+          "title": "Proteas",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/proteas/",
+          "count": 6
+        },
+        {
+          "id": 101,
+          "title": "Rosales",
+          "url": "https://semillasiluro.com/categoria-producto/plantas/rosales/",
+          "count": 37
+        }
+      ],
+      "featured": [
+        {
+          "id": 4962,
+          "name": "BACCARA PERFUMADO",
+          "sku": "0056ILCA0",
+          "image": "assets/p/463ff13e73031e9e90.webp"
+        },
+        {
+          "id": 4964,
+          "name": "CARLA",
+          "sku": "0059ILCA0",
+          "image": "assets/p/0bfbbd8015261db5dd.webp"
+        },
+        {
+          "id": 4966,
+          "name": "CHRYSLER IMPERIAL PERFUMADO",
+          "sku": "0060ILCA0",
+          "image": "assets/p/91fc36e521d4897b0c.webp"
+        },
+        {
+          "id": 4968,
+          "name": "EMINENCE PERFUMADO",
+          "sku": "0063ILCA0",
+          "image": "assets/p/e5715e39f97cfd4677.webp"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Césped",
+      "label": "Semillas de césped",
+      "slug": "cesped",
+      "desc": "Mezclas de semillas de césped en cajas desde 100 g y sacos para superficies mayores. Consulta los formatos y composiciones por referencia.",
+      "alt": "Detalle del césped y de las semillas",
+      "url": "https://semillasiluro.com/categoria-producto/cesped/",
+      "icon": "assets/iconos/cesped.png",
+      "photo": "assets/foto/cesped.webp",
+      "isolated": false,
+      "count": 47,
+      "branches": [
+        {
+          "id": 160,
+          "title": "Caja de 100gr césped",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/caja-de-100gr/",
+          "count": 2
+        },
+        {
+          "id": 163,
+          "title": "Caja de 1kg",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/caja-de-1kg/",
+          "count": 13
+        },
+        {
+          "id": 161,
+          "title": "Caja de 250gr",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/caja-de-250gr/",
+          "count": 3
+        },
+        {
+          "id": 164,
+          "title": "Caja de 3kg",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/caja-de-3kg/",
+          "count": 4
+        },
+        {
+          "id": 162,
+          "title": "Caja de 500gr",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/caja-de-500gr/",
+          "count": 4
+        },
+        {
+          "id": 158,
+          "title": "Sacos de 25kg",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/sacos-de-25kg/",
+          "count": 12
+        },
+        {
+          "id": 159,
+          "title": "Sacos de 5kg",
+          "url": "https://semillasiluro.com/categoria-producto/cesped/sacos-de-5kg/",
+          "count": 9
+        }
+      ],
+      "featured": [
+        {
+          "id": 4892,
+          "name": "MEZCLA DE SEMILLAS DE CÉSPED 7 DÍAS, 1 KILO",
+          "sku": "CE7D 7D1",
+          "image": "assets/p/fc84f4db1986ae0e80.webp"
+        },
+        {
+          "id": 4894,
+          "name": "MEZCLA DE SEMILLAS DE CÉSPED 7 DÍAS, 3 KILOS",
+          "sku": "CE7D 7D2",
+          "image": "assets/p/e04856e9d4eb496727.webp"
+        },
+        {
+          "id": 4896,
+          "name": "MEZCLA DE SEMILLAS DE CÉSPED 7 DÍAS, 5 KILOS",
+          "sku": "CE7D 7D3",
+          "image": "assets/p/94f3737dad1c563188.webp"
+        },
+        {
+          "id": 4897,
+          "name": "MEZCLA DE SEMILLAS DE CÉSPED 7 DÍAS, 25 KILOS",
+          "sku": "CE7D 7D4",
+          "image": "assets/p/545c7ccb5e9c711180.webp"
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Bonsáis y Centros",
+      "label": "Bonsáis y centros",
+      "slug": "bonsais-y-centros",
+      "desc": "Bonsáis y composiciones vegetales para exposición y regalo. La ficha de cada producto recoge el formato disponible en el catálogo.",
+      "alt": "Bonsáis Ficus Ginseng en maceta",
+      "url": "https://semillasiluro.com/categoria-producto/bonsais-y-centros/",
+      "icon": "assets/iconos/bonsais-y-centros.png",
+      "photo": "assets/foto/bonsais-y-centros.webp",
+      "isolated": false,
+      "count": 28,
+      "branches": [
+        {
+          "id": 171,
+          "title": "Bonsáis",
+          "url": "https://semillasiluro.com/categoria-producto/bonsais-y-centros/bonsais/",
+          "count": 8
+        },
+        {
+          "id": 172,
+          "title": "Centros",
+          "url": "https://semillasiluro.com/categoria-producto/bonsais-y-centros/centros/",
+          "count": 20
+        }
+      ],
+      "featured": [
+        {
+          "id": 9219,
+          "name": "Bonsái Microcarpa con Maceta M/25",
+          "sku": "",
+          "image": "assets/p/a787dee59f159ec707.webp"
+        },
+        {
+          "id": 9222,
+          "name": "Bonsái Ficus Ginseng 750gr Microcarpa con Maceta M/24",
+          "sku": "",
+          "image": "assets/p/53623415d1aa857f73.webp"
+        },
+        {
+          "id": 9224,
+          "name": "Bonsái Ginseng Microcarpa 250gr con maceta M/15",
+          "sku": "",
+          "image": "assets/p/0ff9bc931dceaf89da.webp"
+        },
+        {
+          "id": 9226,
+          "name": "Bonsái Ficus Microcarpa 250gr M/14",
+          "sku": "",
+          "image": "assets/p/e0029d5db28b6d65cc.webp"
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Terrarios",
+      "label": "Terrarios",
+      "slug": "terrarios",
+      "desc": "Composiciones de plantas en vidrio con distintos tamaños, soportes y formas. Consulta el formato de cada conjunto antes de preparar tu pedido.",
+      "alt": "Composiciones vegetales bajo vidrio",
+      "url": "https://semillasiluro.com/categoria-producto/terrarios/",
+      "icon": "assets/iconos/terrarios.png",
+      "photo": "assets/foto/terrarios.webp",
+      "isolated": false,
+      "count": 34,
+      "branches": [],
+      "featured": [
+        {
+          "id": 9259,
+          "name": "Composición Terrario Cilindrio Pequeño M/10",
+          "sku": "",
+          "image": "assets/p/0d26553ae4af0a38b1.webp"
+        },
+        {
+          "id": 9260,
+          "name": "Composición Terrario Cápsula Pequeña M/12",
+          "sku": "",
+          "image": "assets/p/2655f860a46216a376.webp"
+        },
+        {
+          "id": 9263,
+          "name": "Composición Terrario Rombo M/12",
+          "sku": "",
+          "image": "assets/p/84d9457688cc62990a.webp"
+        },
+        {
+          "id": 9264,
+          "name": "Composición Terrario Mediano M/15",
+          "sku": "",
+          "image": "assets/p/c1eeb57a74b5743428.webp"
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "name": "Colección Hidropónica",
+      "label": "Colección hidropónica",
+      "slug": "coleccion-hidroponica",
+      "desc": "Arreglos de plantas cultivadas en agua, con raíces visibles y presentaciones para interior. Explora las composiciones publicadas.",
+      "alt": "ANTHURIUM HIDROPÓNICA M/15",
+      "url": "https://semillasiluro.com/categoria-producto/coleccion-hidroponica/",
+      "icon": "assets/iconos/coleccion-hidroponica.png",
+      "photo": "assets/p/1ab66a596139f57fb6.webp",
+      "isolated": true,
+      "count": 6,
+      "branches": [],
+      "featured": [
+        {
+          "id": 9881,
+          "name": "ANTHURIUM HIDROPÓNICA M/15",
+          "sku": "",
+          "image": "assets/p/1ab66a596139f57fb6.webp"
+        },
+        {
+          "id": 9888,
+          "name": "CLUSIA HIDROPONICA M/15",
+          "sku": "",
+          "image": "assets/p/3b9f97ef107bf5bc97.webp"
+        },
+        {
+          "id": 9889,
+          "name": "PHILODEDNRO BIRKIN HIDROPONICO M/15",
+          "sku": "",
+          "image": "assets/p/204c975bd52ef6a4a5.webp"
+        },
+        {
+          "id": 9890,
+          "name": "MINI HIDROPONICO MIX M/5",
+          "sku": "",
+          "image": "assets/p/71f351bf1a0270135e.webp"
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "name": "Orquídeas",
+      "label": "Orquídeas",
+      "slug": "orquideas",
+      "desc": "Orquídeas y composiciones en maceta para la venta profesional. Explora las presentaciones publicadas en esta gama.",
+      "alt": "Orquídea Phalaenolepsis 3 St. Michelangelo M/12",
+      "url": "https://semillasiluro.com/categoria-producto/orquideas/",
+      "icon": "assets/iconos/orquideas.png",
+      "photo": "assets/p/28d044273ced555d5b.webp",
+      "isolated": true,
+      "count": 28,
+      "branches": [],
+      "featured": [
+        {
+          "id": 9173,
+          "name": "Orquídea Phalaenolepsis 3 St. Michelangelo M/12",
+          "sku": "",
+          "image": "assets/p/28d044273ced555d5b.webp"
+        },
+        {
+          "id": 9175,
+          "name": "Orquídea Phalaenopsis 2 St. Michelangelo M/12",
+          "sku": "",
+          "image": "assets/p/0c9280acbdb5809e49.webp"
+        },
+        {
+          "id": 9177,
+          "name": "Orquídea Phalaenopsis 2 St. Leonardo M/12",
+          "sku": "",
+          "image": "assets/p/6a6e1ae3af59dc75cd.webp"
+        },
+        {
+          "id": 9179,
+          "name": "Orquídea Phalaenopsis 2 St. Rafaello M/12",
+          "sku": "",
+          "image": "assets/p/5ec04a21497d000dec.webp"
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Rosas estabilizadas",
+      "label": "Rosas estabilizadas",
+      "slug": "rosas-estabilizadas",
+      "desc": "Rosas preservadas presentadas en varios formatos para floristería, decoración y regalo.",
+      "alt": "Rosa Estabilizada 8×8",
+      "url": "https://semillasiluro.com/categoria-producto/rosas-estabilizadas/",
+      "icon": "assets/iconos/rosas-estabilizadas.png",
+      "photo": "assets/p/a8e8739e8ff9bca024.webp",
+      "isolated": true,
+      "count": 10,
+      "branches": [],
+      "featured": [
+        {
+          "id": 9302,
+          "name": "Rosa Estabilizada 8×8",
+          "sku": "",
+          "image": "assets/p/a8e8739e8ff9bca024.webp"
+        },
+        {
+          "id": 9304,
+          "name": "Rosa Estabilizada 6×6",
+          "sku": "",
+          "image": "assets/p/76ee4d3ad051f102b5.webp"
+        },
+        {
+          "id": 9306,
+          "name": "Rosa Estabilizada con piedrecitas M/10",
+          "sku": "",
+          "image": "assets/p/68f85cc9a4eb3b33c8.webp"
+        },
+        {
+          "id": 9864,
+          "name": "Rosa Estabilizada Individual M/11",
+          "sku": "",
+          "image": "assets/p/9cb591059d11e272ba.webp"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Legumbres",
+      "label": "Legumbres",
+      "slug": "legumbres",
+      "desc": "Selección de legumbres publicada para venta profesional. Consulta el detalle de la referencia y su presentación.",
+      "alt": "LEGUMBRES",
+      "url": "https://semillasiluro.com/categoria-producto/legumbres/",
+      "icon": "assets/iconos/legumbres.png",
+      "photo": "assets/p/98c65cfe7f77e8d879.webp",
+      "isolated": true,
+      "count": 1,
+      "branches": [],
+      "featured": [
+        {
+          "id": 8723,
+          "name": "LEGUMBRES",
+          "sku": "",
+          "image": "assets/p/98c65cfe7f77e8d879.webp"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Semillas de flores",
+      "label": "Semillas de flores",
+      "slug": "semillas-de-flores",
+      "desc": "Semillas para complementar la gama de jardín y de flor. Consulta la referencia publicada para conocer su presentación.",
+      "alt": "SEMILLAS DE FLORES",
+      "url": "https://semillasiluro.com/categoria-producto/semillas-de-flores/",
+      "icon": "assets/iconos/semillas-de-flores.png",
+      "photo": "assets/p/1c509635fde11206f6.webp",
+      "isolated": true,
+      "count": 1,
+      "branches": [],
+      "featured": [
+        {
+          "id": 8724,
+          "name": "SEMILLAS DE FLORES",
+          "sku": "",
+          "image": "assets/p/1c509635fde11206f6.webp"
+        }
+      ]
+    }
+  ],
+  "hero": "assets/foto/portada-plantios.webp",
+  "hero_detail": "assets/foto/portada-cactus.webp",
+  "company": "assets/foto/instalaciones-iluro.webp",
+  "work": "assets/foto/ampliacion.webp",
+  "trade": "assets/foto/iberflora.webp",
+  "pdf": [
+    {
+      "cover": "assets/cubiertas/27bd388.jpg",
+      "name": "Bulbos de otoño · colección BLACK 2025",
+      "url": "https://semillasiluro.com/wp-content/uploads/2025/10/CATALOGO-BLACK-OTONO-2025.pdf",
+      "pages": 11
+    },
+    {
+      "cover": "assets/cubiertas/da5be52.jpg",
+      "name": "Orto Mio · campaña 2024",
+      "url": "https://semillasiluro.com/PDF/CATALOGO-ORTO-MIO-2024.pdf",
+      "pages": 20
+    },
+    {
+      "cover": "assets/cubiertas/7623917.jpg",
+      "name": "Plantíos Orto Mio · listado de variedades 2024",
+      "url": "https://semillasiluro.com/PDF/CATALOGO-PLANTIOS-ORTO-MIO-2024-LISTADO-VARIEDADES.pdf",
+      "pages": 12
+    },
+    {
+      "cover": "assets/cubiertas/ff58449.jpg",
+      "name": "GIROMAGI · cactus y suculentas 2021",
+      "url": "https://semillasiluro.com/PDF/GIROMAGIcatalogo2021semillas.pdf",
+      "pages": 28
+    },
+    {
+      "cover": "assets/cubiertas/bf161d3.jpg",
+      "name": "Cactus y suculentas · promociones 2021–2022",
+      "url": "https://semillasiluro.com/PDF/CATALOGOpromo2021_2022semillas.pdf",
+      "pages": 102
+    },
+    {
+      "cover": "assets/cubiertas/99ede39.jpg",
+      "name": "Plantíos Orto Mio · listado 2021",
+      "url": "https://semillasiluro.com/PDF/CATALOGO-PLANTIOS-2021.pdf",
+      "pages": 21
+    },
+    {
+      "cover": "assets/cubiertas/1a8310d.jpg",
+      "name": "Orto Mio · campaña 2020",
+      "url": "https://semillasiluro.com/PDF/CATALOGO-ORTO-MIO-2020.pdf",
+      "pages": 22
+    },
+    {
+      "cover": "assets/cubiertas/f5de774.jpg",
+      "name": "Orto Mio · catálogo italiano 2021",
+      "url": "https://semillasiluro.com/PDF/LISTINO_2021.pdf",
+      "pages": 24
+    }
+  ],
+  "hero_mobile": "assets/foto/portada-plantios-movil.webp",
+  "escaparates": [
+    {
+      "id": "ultimos-productos",
+      "titulo": "Últimos productos",
+      "familia": 167,
+      "enlace": "Ver todos los terrarios",
+      "productos": [
+        9922,
+        9920,
+        9915,
+        9924
+      ]
+    },
+    {
+      "id": "productos-destacados",
+      "titulo": "Productos destacados",
+      "familia": 82,
+      "enlace": "Ver cactus y suculentas",
+      "productos": [
+        4100,
+        4097,
+        4079,
+        4077
+      ]
+    }
+  ]
+}

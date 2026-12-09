@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#064b2e">
+<title>Acceso profesional | Semillas Iluro</title><meta name="description" content="Accede a la oferta profesional de Semillas Iluro.">
+<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="assets/iluro.css">
+<link rel="stylesheet" href="assets/portal.css">
+<script defer src="assets/portal-datos.js"></script>
+<script defer src="assets/portal-demo.js"></script>
+<script defer src="assets/portal.js"></script></head><body class="portal-document">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="purchase-header">
+<div class="purchase-top"><div class="wrap purchase-top-inner">
+<div class="purchase-identity"><img src="assets/logo.png" width="136" height="50" alt="Semillas Iluro"><span>Portal de compras</span></div>
+<a class="purchase-public" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span>Volver a la web</span></a>
+</div></div>
+<div class="purchase-nav-row" id="portal-navigation" hidden><div class="wrap purchase-nav-inner">
+<nav class="portal-nav" aria-label="Portal de compras">
+<a href="#oferta" data-view="oferta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg> Catálogo</a>
+<a href="#pedido" data-view="pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m4 10 2 9h12l2-9M3 10h18M8 10l4-6 4 6m-6 3v3m4-3v3"/></svg> Cesta <span id="portal-cart-count">0</span></a>
+<a href="#historial" data-view="historial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 4h8l3 3v13H5V4h3zm7 0v4h4M8 12h8m-8 4h5"/></svg> Mis pedidos</a></nav>
+<div class="portal-account"><span id="portal-company"></span><button type="button" class="plain" id="portal-logout"><span class="portal-logout-long">Cerrar sesión</span><span class="portal-logout-short" aria-hidden="true">Salir</span></button></div>
+</div><p class="wrap portal-error" id="portal-account-error" role="alert" hidden></p></div>
+</header>
+<main id="contenido"><div class="wrap portal-access">
+<section class="portal-login-layout" aria-labelledby="portal-login-title">
+<figure class="portal-login-photo"><img src="assets/foto/portada-plantios.webp" alt="Cultivos de Semillas Iluro" class="" fetchpriority="high" decoding="sync"></figure>
+<div class="portal-login-panel">
+<h1 id="portal-login-title">Acceso profesional</h1>
+<p class="portal-subtle" id="portal-login-note">Demo. Usa un correo y una contraseña inventados.</p>
+<form id="portal-login" method="post">
+<label for="portal-email">Correo electrónico</label>
+<input id="portal-email" name="email" type="email" autocomplete="username" required maxlength="200">
+<label for="portal-password">Contraseña</label>
+<input id="portal-password" name="password" type="password" autocomplete="current-password" required maxlength="200">
+<p id="login-error" class="portal-error" role="alert" hidden></p>
+<button type="submit" class="button primary">Iniciar sesión</button>
+</form>
+<noscript><p>Activa JavaScript para entrar en el portal.</p></noscript>
+</div></section></div><div class="wrap portal-workspace" hidden>
+<p id="portal-start" role="status">Abriendo el portal profesional…</p>
+<noscript><p>Activa JavaScript para consultar la oferta y preparar un pedido.</p></noscript>
+<div id="portal-app" hidden>
+<p class="portal-demo-notice"><strong>Demostración</strong><span>Stock y precios simulados. Los pedidos son de prueba.</span></p>
+<p class="search-sr-only" id="portal-status" role="status" aria-atomic="true"></p>
+<section class="portal-view" id="oferta" aria-labelledby="oferta-titulo">
+<div class="portal-inventory-title"><div><h1 id="oferta-titulo" tabindex="-1">Oferta profesional</h1><p>Localiza tus referencias, consulta el stock y prepara tu pedido.</p></div>
+<figure><img src="assets/foto/portada-plantios.webp" alt="" class="" loading="lazy" decoding="async"></figure></div>
+<div class="portal-catalogue-tools" id="oferta-controles">
+<div class="portal-catalogue-top"><div class="portal-view-switch" role="group" aria-label="Vista del catálogo">
+<button type="button" class="portal-layout-option" data-layout="cards" aria-pressed="false">Tarjetas</button>
+<button type="button" class="portal-layout-option" data-layout="table" aria-pressed="false">Tabla</button>
+<button type="button" class="portal-layout-option" data-layout="list" aria-pressed="true">Lista</button>
+</div><p id="oferta-resultados" class="portal-subtle" role="status"></p></div>
+<form class="portal-filters" role="search">
+<div><label for="oferta-buscar">Buscar en la oferta</label><input id="oferta-buscar" type="search" placeholder="Nombre o ref." autocomplete="off"></div>
+<div><label for="oferta-familia">Familia</label><select id="oferta-familia"><option value="">Todas</option></select></div>
+<div><label for="oferta-formato">Formato</label><select id="oferta-formato"><option value="">Todos</option></select></div>
+<label class="portal-stock-filter"><input id="oferta-con-stock" type="checkbox"> Solo con stock</label>
+</form>
+<button id="oferta-limpiar" class="plain" type="button" hidden>Limpiar filtros</button>
+</div>
+<div id="oferta-lista"></div>
+<nav id="oferta-paginas" class="portal-pagination" aria-label="Páginas de la oferta" hidden>
+<button type="button" class="button outline" id="oferta-anterior" aria-label="Página anterior">←</button><span id="oferta-pagina" role="status"></span>
+<button type="button" class="button outline" id="oferta-siguiente" aria-label="Página siguiente">→</button></nav>
+</section>
+<section class="portal-view" id="pedido" aria-labelledby="pedido-titulo" hidden>
+<div class="portal-section-head"><div><h1 id="pedido-titulo" tabindex="-1">Tu cesta</h1><p>Revisa las cantidades y elige cómo quieres recibirlo.</p></div><a class="button outline" href="#oferta">Seguir comprando</a></div>
+<p class="portal-confirmation" id="pedido-aviso" role="status" hidden></p>
+<p class="portal-empty" id="pedido-vacio" hidden>Tu pedido está vacío. Elige alguna referencia de la oferta para empezar.</p>
+<div id="pedido-contenido" class="portal-order-layout" hidden>
+<div><ul id="pedido-lista" class="portal-cart-list"></ul></div>
+<form class="portal-order-summary" id="pedido-form">
+<h3>Resumen del pedido</h3>
+<label for="pedido-entrega">Modalidad de entrega</label>
+<select id="pedido-entrega" name="delivery"><option value="pickup">Recogida en Dosrius</option><option value="shipping">Envío a mi negocio</option></select>
+<div id="pedido-postal-grupo" hidden><label for="pedido-postal">Código postal de ejemplo</label><input id="pedido-postal" name="postal" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="off"></div>
+<label for="pedido-nota">Observaciones <small>(opcional)</small></label><textarea id="pedido-nota" name="note" rows="2" maxlength="300"></textarea>
+<div class="portal-subtotal"><span>Subtotal de prueba<span id="pedido-unidades"></span><small>Sin impuestos ni portes</small></span><strong id="pedido-subtotal"></strong></div>
+<p class="portal-subtle">El pedido se registra en la demo. Usa datos de ejemplo.</p>
+<p class="portal-error" id="pedido-error" role="alert" hidden></p>
+<button type="submit" class="button primary">Registrar pedido de prueba</button>
+</form>
+</div>
+</section>
+<section class="portal-view" id="historial" aria-labelledby="historial-titulo" hidden>
+<div class="portal-section-head"><div><h1 id="historial-titulo" tabindex="-1">Historial de pedidos</h1><p>Consulta los pedidos de prueba registrados con esta cuenta.</p></div><a class="button outline" href="#oferta">Ver oferta</a></div>
+<p class="portal-confirmation" id="pedido-confirmacion" tabindex="-1" hidden></p>
+<div class="portal-history-layout"><div id="portal-orders"></div>
+<aside class="portal-csv" aria-labelledby="portal-csv-title"><h3 id="portal-csv-title">Importar desde CSV</h3>
+<p class="portal-subtle" id="portal-csv-help">Usa las columnas código y unidades.</p>
+<a class="button outline" download="pedido-semillas-iluro.csv" href="data:text/csv;charset=utf-8,codigo%3Bunidades%0AH415%3B4%0A">Descargar plantilla</a>
+<label for="portal-csv-input">Archivo CSV</label><input id="portal-csv-input" type="file" accept=".csv,text/csv" aria-describedby="portal-csv-help">
+<p class="portal-error" id="portal-csv-error" role="status" hidden></p></aside></div>
+</section>
+</div></div></main>
+<footer class="portal-footer"><div class="wrap"><span>Semillas Iluro, S.L.U.</span><a href="contacto.html">Contacto comercial</a><a href="https://semillasiluro.com/politica-privacidad/">Privacidad</a></div></footer>
+</body></html>
